@@ -1,0 +1,17 @@
+city,corridor_prefix,corridor_name,images,vehicle_annotations,pedestrian_annotations,road_annotations,total_annotations
+Istanbul,katar,Katar Caddesi (Sariyer/Maslak Corridor),2291,18340,7081,2347,27768
+Istanbul,muallimnaci,Muallim Naci Caddesi / Ortakoy Coastal Corridor,1497,22200,14199,1524,37923
+Istanbul,libadiye,Libadiye Caddesi (Uskudar/Bulgurlu),814,10409,2871,730,14010
+Istanbul,levent,Levent / Buyukdere Central Business District,529,6360,2272,490,9122
+Istanbul,bagdat-1,Bagdat Caddesi (Kadikoy),341,6380,7293,338,14011
+Istanbul,ciragan,Ciragan Caddesi (Besiktas–Ortakoy),259,2855,4268,259,7382
+Istanbul,barbaros,Barbaros Bulvari (Besiktas),69,535,106,66,707
+Istanbul,dolmabahce,Dolmabahce Caddesi (Besiktas),60,93,56,68,217
+Istanbul,taksim,Taksim / Beyoglu Central Square Approaches,23,81,21,24,126
+Marseille,marsilya,Marseille City Centre — Primary Central Corridors,2619,41934,18380,2534,62848
+Marseille,marsilya2,Marseille City Centre — Secondary Central Sectors,1138,17244,3034,1134,21412
+Munich,munih-einstein,Einsteinstrasse (Au-Haidhausen / Bogenhausen),1980,14419,2793,2262,19474
+Munich,munih-leopold,Leopoldstrasse (Schwabing / Maxvorstadt),1029,13181,6495,1050,20726
+Munich,munih-isar,Isar Riverfront Urban Approaches,108,1420,386,119,1925
+Paris,paris-champs,Avenue des Champs-Elysees & Surroundings,933,12664,10796,988,24448
+Total,all,All 15 Urban Corridors,13690,168115,80051,13933,262099

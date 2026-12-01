@@ -1,0 +1,25 @@
+# Ultralytics YOLO Dataset Configuration Template (GSU-Urban3D-Perception)
+# Compatible with YOLOv8, YOLOv10, and YOLOv26 object detection pipelines (task=detect)
+# Update `path` to your local dataset directory containing user-acquired imagery and YOLO .txt labels.
+
+path: /path/to/local/dataset_root
+train: train/images
+val: valid/images
+test: test/images
+
+# Number of object detection classes
+nc: 3
+
+# Class ID -> Class Name mapping
+names:
+  0: pedestrian
+  1: road
+  2: vehicle
+
+# Evaluated experimental partition protocols in the study:
+# - Standard multi-city train-test splits: 65:35, 70:30, 75:25, 95:5
+# - Cross-city generalization (Leave-One-City-Out):
+#     1) Train: Marseille + Munich + Paris  -> Test: Istanbul
+#     2) Train: Istanbul + Munich + Paris   -> Test: Marseille
+#     3) Train: Istanbul + Marseille + Paris -> Test: Munich
+#     4) Train: Istanbul + Marseille + Munich -> Test: Paris

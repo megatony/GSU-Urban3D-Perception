@@ -1,0 +1,9 @@
+# OS / Editor files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# Proprietary raw Street View imagery is intentionally excluded per Google Terms of Service
+*.jpg
+*.jpeg
