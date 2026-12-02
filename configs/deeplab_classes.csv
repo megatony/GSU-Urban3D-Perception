@@ -1,0 +1,5 @@
+pixel_value,class_name,role,description
+0,background,background,"Unannotated urban background (sky, buildings, vegetation, sidewalks, street furniture)"
+1,pedestrian,foreground,"Visually identifiable walking, standing, or sitting pedestrians (including partially occluded instances)"
+2,road,foreground,"Visible drivable roadway surface"
+3,vehicle,foreground,"Motorized and active road vehicles (cars, buses, trucks, moving/active bicycles and scooters)"

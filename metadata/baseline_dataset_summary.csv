@@ -1,0 +1,5 @@
+category,small_annotations,medium_annotations,large_annotations,total_annotations,share_percent
+vehicle,75068,18135,4607,97810,65.31
+pedestrian,40938,1501,16,42455,28.35
+road,76,165,9246,9487,6.34
+total,116082,19801,13869,149752,100.00

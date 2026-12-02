@@ -1,0 +1,6 @@
+city,country,baseline_curated_panoramas,baseline_share_percent,augmented_images,augmented_image_share_percent,vehicle_annotations_aug,pedestrian_annotations_aug,road_annotations_aug,total_annotations_aug,avg_annotations_per_image_aug
+Istanbul,Turkey,2715,30.40,5883,42.97,67253,38167,5846,111266,18.91
+Marseille,France,2776,31.08,3757,27.44,59178,21414,3668,84260,22.43
+Munich,Germany,2657,29.75,3117,22.77,29020,9674,3431,42125,13.51
+Paris,France,784,8.78,933,6.82,12664,10796,988,24448,26.20
+Total,All,8932,100.00,13690,100.00,168115,80051,13933,262099,19.15
