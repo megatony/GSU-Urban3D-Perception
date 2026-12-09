@@ -1,10 +1,17 @@
 # GSU-Urban3D-Perception
 
+[![DOI](https://img.shields.io/badge/DOI-10.3390%2Fapp162412209-blue)](https://doi.org/10.3390/app162412209)
+[![Journal](https://img.shields.io/badge/Applied%20Sciences-2026%2C%2016(24)%2C%2012209-2ea44f)](https://www.mdpi.com/2076-3417/16/24/12209)
+[![Open Access PDF](https://img.shields.io/badge/Open%20Access-PDF-d9534f)](https://www.mdpi.com/2076-3417/16/24/12209/pdf)
+
 **Cross-City Understanding of Detection and Semantic Segmentation in Equirectangular Urban Panoramas**  
 *Derived Dataset Metadata, Split Manifests, Corridor Source References, and Benchmark Documentation*
 
+**Published Paper:** [*Applied Sciences* **2026**, *16*(24), 12209](https://www.mdpi.com/2076-3417/16/24/12209) *(Special Issue: [Advanced Signal and Image Processing for Applied Engineering](https://www.mdpi.com/journal/applsci/special_issues/7D3V0059G7))*  
+**DOI:** [https://doi.org/10.3390/app162412209](https://doi.org/10.3390/app162412209) | **Article Webpage:** [mdpi.com/2076-3417/16/24/12209](https://www.mdpi.com/2076-3417/16/24/12209) | **Full-Text PDF:** [Download PDF](https://www.mdpi.com/2076-3417/16/24/12209/pdf)
+
 **Institutions:**  
-- Department of Computer Engineering, Galatasaray University (NLPLAB), Istanbul, Turkey  
+- Department of Computer Engineering, NLPLAB, Galatasaray University, Istanbul, Turkey  
 - Institut Fresnel, Aix-Marseille University, CNRS, Centrale Marseille, Marseille, France  
 
 **Authors:** Bahadır Akın Akgül, Abdulkadir Hazar Ünal, Ismail Burak Parlak\*, Mouloud Adel, and Salah Bourennane
@@ -149,6 +156,7 @@ Following the instance-enhancement / augmentation expansion stage, the dataset c
 ```text
 GSU-Urban3D-Perception/
 ├── README.md                                        # Benchmark documentation & GSV data policy
+├── CITATION.cff                                     # Machine-readable citation metadata (DOI: 10.3390/app162412209)
 ├── LICENSE                                          # CC BY-NC 4.0 license (derived materials only)
 ├── metadata/
 │   ├── baseline_dataset_summary.csv                 # Curated 8,932-image class x object-size counts
@@ -190,14 +198,21 @@ Include your institutional affiliation and a brief description of your intended 
 
 ## 7. Citation
 
-If you use the **GSU-Urban3D-Perception** metadata, split definitions, or benchmark protocols in your research, please cite:
+If you use the **GSU-Urban3D-Perception** metadata, split definitions, or benchmark protocols in your research, please cite our published article:
+
+> Akgül, B.A.; Ünal, A.H.; Parlak, I.B.; Adel, M.; Bourennane, S. Cross-City Understanding of Detection and Semantic Segmentation in Equirectangular Urban Panoramas. *Appl. Sci.* **2026**, *16*, 12209. [https://doi.org/10.3390/app162412209](https://doi.org/10.3390/app162412209)
 
 ```bibtex
 @article{akgul2026crosscity,
-  author  = {Akg{\"u}l, Bahad{\i}r Ak{\i}n and {\"U}nal, Abdulkadir Hazar and Parlak, Ismail Burak and Adel, Mouloud and Bourennane, Salah},
-  title   = {Cross-City Understanding of Detection and Semantic Segmentation in Equirectangular Urban Panoramas},
-  journal = {Applied Sciences},
-  year    = {2026},
-  note    = {Repository: \url{https://github.com/megatony/GSU-Urban3D-Perception}}
+  author         = {Akg{\"u}l, Bahad{\i}r Ak{\i}n and {\"U}nal, Abdulkadir Hazar and Parlak, Ismail Burak and Adel, Mouloud and Bourennane, Salah},
+  title          = {Cross-City Understanding of Detection and Semantic Segmentation in Equirectangular Urban Panoramas},
+  journal        = {Applied Sciences},
+  volume         = {16},
+  number         = {24},
+  article-number = {12209},
+  year           = {2026},
+  issn           = {2076-3417},
+  doi            = {10.3390/app162412209},
+  url            = {https://www.mdpi.com/2076-3417/16/24/12209}
 }
 ```

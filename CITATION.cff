@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use the GSU-Urban3D-Perception dataset metadata, split manifests, or benchmark protocols, please cite our published article below."
+title: "GSU-Urban3D-Perception: Cross-City Understanding of Detection and Semantic Segmentation in Equirectangular Urban Panoramas"
+type: dataset
+url: "https://github.com/megatony/GSU-Urban3D-Perception"
+repository-code: "https://github.com/megatony/road-scene-segmentation"
+license: CC-BY-NC-4.0
+authors:
+  - family-names: "Akgül"
+    given-names: "Bahadır Akın"
+    orcid: "https://orcid.org/0009-0003-6367-4571"
+  - family-names: "Ünal"
+    given-names: "Abdulkadir Hazar"
+    orcid: "https://orcid.org/0009-0004-9415-690X"
+  - family-names: "Parlak"
+    given-names: "Ismail Burak"
+    orcid: "https://orcid.org/0000-0002-0887-4226"
+  - family-names: "Adel"
+    given-names: "Mouloud"
+    orcid: "https://orcid.org/0000-0003-2840-0172"
+  - family-names: "Bourennane"
+    given-names: "Salah"
+    orcid: "https://orcid.org/0000-0002-4683-6685"
+preferred-citation:
+  type: article
+  title: "Cross-City Understanding of Detection and Semantic Segmentation in Equirectangular Urban Panoramas"
+  authors:
+    - family-names: "Akgül"
+      given-names: "Bahadır Akın"
+      orcid: "https://orcid.org/0009-0003-6367-4571"
+    - family-names: "Ünal"
+      given-names: "Abdulkadir Hazar"
+      orcid: "https://orcid.org/0009-0004-9415-690X"
+    - family-names: "Parlak"
+      given-names: "Ismail Burak"
+      orcid: "https://orcid.org/0000-0002-0887-4226"
+    - family-names: "Adel"
+      given-names: "Mouloud"
+      orcid: "https://orcid.org/0000-0003-2840-0172"
+    - family-names: "Bourennane"
+      given-names: "Salah"
+      orcid: "https://orcid.org/0000-0002-4683-6685"
+  journal: "Applied Sciences"
+  publisher:
+    name: "MDPI"
+  issn: "2076-3417"
+  volume: 16
+  issue: 24
+  start: 12209
+  year: 2026
+  month: 12
+  doi: "10.3390/app162412209"
+  url: "https://www.mdpi.com/2076-3417/16/24/12209"
